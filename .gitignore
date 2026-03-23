@@ -1,0 +1,34 @@
+# ==========================
+# Backend (Bun + Elysia)
+# ==========================
+backend/node_modules/
+backend/dist/
+backend/bun.lockb
+backend/.env
+backend/.DS_Store
+
+# ==========================
+# Frontend (Next.js + Tailwind)
+# ==========================
+frontend/node_modules/
+frontend/.next/
+frontend/.env
+frontend/.DS_Store
+frontend/.turbo/
+
+# ==========================
+# OS / IDE files
+# ==========================
+*.log
+*.tmp
+*.swp
+*.swo
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# ==========================
+# Optional: TypeScript build
+# ==========================
+*.tsbuildinfo
